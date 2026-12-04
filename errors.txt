@@ -1,0 +1,17 @@
+bookcopy.c: (in function createBookCopy)
+bookcopy.c:37:9: Arrow access from possibly null pointer copy: copy->copyId
+  A possibly null pointer is dereferenced.  Value is either the result of a
+  function which may return null (in which case, code should check it is not
+  null), or a global, parameter or structure field declared with the null
+  qualifier. (Use -nullderef to inhibit warning)
+   bookcopy.c:35:22: Storage copy may become null
+bookcopy.c: (in function destroyBookCopy)
+bookcopy.c:44:10: Implicitly temp storage copy passed as only param:
+                     free (copy)
+  Temp storage (associated with a formal parameter) is transferred to a
+  non-temporary reference. The storage may be released or new aliases created.
+  (Use -temptrans to inhibit warning)
+bookcopy.c:23:5: Function exported but not used outside bookcopy: isAvailable
+  A declaration is exported, but not used outside this module. Declaration can
+  use static qualifier. (Use -exportlocal to inhibit warning)
+   bookcopy.c:49:1: Definition of isAvailable
